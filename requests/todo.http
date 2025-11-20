@@ -1,0 +1,53 @@
+### Get all todos
+GET http://localhost:3000/api/todos
+
+###
+
+### Create a new todo
+POST http://localhost:3000/api/todos
+Content-Type: application/json
+
+{
+  "title": "Learn Nuxt.js",
+  "description": "Build a todo app with CRUD operations"
+}
+
+###
+
+### Create another todo
+POST http://localhost:3000/api/todos
+Content-Type: application/json
+
+{
+  "title": "Complete the project",
+  "description": "Finish building the todo application"
+}
+
+###
+
+### Update a todo (change ID to an existing one)
+PUT http://localhost:3000/api/todos/1
+Content-Type: application/json
+
+{
+  "title": "Learn Nuxt.js - Updated",
+  "description": "Build a todo app with CRUD operations",
+  "completed": true
+}
+
+###
+
+### Toggle todo completion status
+PUT http://localhost:3000/api/todos/1
+Content-Type: application/json
+
+{
+  "completed": false
+}
+
+###
+
+### Delete a todo (change ID to an existing one)
+DELETE http://localhost:3000/api/todos/1
+
+###
